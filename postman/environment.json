@@ -1,0 +1,28 @@
+{
+	"id": "bb8ce4b2-eea7-447a-9a03-4fb9b55daa80",
+	"name": "FakeStoreEnv",
+	"values": [
+		{
+			"key": "base_url",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "token",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "product_id",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2025-12-24T23:07:14.917Z",
+	"_postman_exported_using": "Postman/11.77.2"
+}
